@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>REsuME</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="front.html">HOME</a></li>
+            <li><a href="login.html">LOGIN SIGN UP</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+    </nav>
+    <h1>INTRODUCING SUEQUEST </h1>
+    <h2>The ultimate resume Inspector AI</h2>
+    <p>
+        Do you find it hard to prepare or review your resume on your own?
+    <p>
+        Also standing in front of the interview panel without any preparation feels the worst!
+
+    </p>
+    Worry no more, SueQuest is here to help you ace your resume and interviews.
+    </p>
+    <h4>scroll to find details !</h4>
+    <h2>LOGIN</h2>
+    <form action="login.php" method="post">
+        <div id="loginForm">
+            <label for="username">USERNAME : </label>
+            <input type="text" id="user" placeholder="enter username" /><br>
+            <label for="password">PASSWORD: </label>
+            <input type="password" id="user" placeholder="enter password" />
+            <br />
+            <input type="submit" value="LOGIN" />
+            <p>not a user? <a href="signup.html" id='show-signup'>SIGN UP</a></p>
+        </div>
+        <div id="signupForm" style="display:none;">
+            <h2>SIGN UP</h2>
+            <form acttion="signup.php" method="POST">
+            </form><label for="new-username">SET USERNAME : </label>
+            <input type="text" id="new-username" placeholder="valkyrie" />
+            <br />
+            <label for="new-password">SET PASSWORD: </label>
+            <input type="password" id="new-password" placeholder="enter password" /><br>
+            <label for="re-enter-password">RE-ENTER PASSWORD: </label>
+            <input type="password" id="re-enter-password" placeholder="re-enter password" />
+            <br />
+            <input type="submit" value="SIGN UP" />
+            <p>already a user ? <a href="login.html" id="show-login">LOGIN</a></p>
+
+        </div>
+    </form>
+    <script src="front.js"></script>
+</body>
+
+</html>
